@@ -6,102 +6,119 @@ changelog_url: "not_established"
 delivery_method: "not_established"
 target_repository: "not_established"
 default_branch: "not_established"
-updated_at: "2026-12-12"
+updated_at: "2026-12-14"
 ---
 
 # Vidou 当前待办事项
 
 ## 已批准任务
 
-### 发布博客文章 How to Make AI Image to Video Motion Look More Realistic
+### 发布博客文章 Source Image Checklist for AI Video: Resolution, Framing and Subject Space
 
-- 优先级：`P1`
-- 页面或界面：`https://vidou.ai/blog/realistic-image-to-video-motion/`、Blog 列表、XML Sitemap、提示词指南和常见问题指南。
-- 当前问题与线上证据：目标 URL 返回 404。现有提示词指南侧重写法，常见问题指南覆盖多种生成故障，本篇填补自然动作的时序、接触与固定参照检查。
+- 优先级：P1
+- 页面或界面：`https://vidou.ai/blog/source-image-checklist-for-ai-video/`、Blog 列表、Sitemap 及下列两篇旧文。
+- 当前问题与线上证据：目标页返回 404，Blog 列表和 Sitemap 尚无此文。现有比例指南介绍画幅选择，自然动作指南讲解时序，本篇帮助首次制作视频的读者在上传前按实际裁切范围判断原图是否可用。
 - 修改要求：
-
-  1. 使用下方英文定稿。Slug 为 `realistic-image-to-video-motion`，canonical 为 `https://vidou.ai/blog/realistic-image-to-video-motion/`。SEO Title 为 `How to Make AI Image to Video Motion Look Realistic | Vidou`。Meta Description 为 `Make AI Image to Video motion look more realistic with clear starts and stops, stable contact points, and practical prompt fixes for common scenes.` H1 与正文标题一致。分类为 `Guide`，阅读时长为 `7 min read`，署名显示 `By Vidou`，作者链接到 `https://vidou.ai/about/`。
-  2. 沿用文章模板的面包屑。Open Graph 类型为 `article`，标题同 H1，描述同 Meta Description，URL 同 canonical，配图使用 Hero 原图绝对 URL，宽高 1536×864，Alt 同 Hero。Twitter 使用 `summary_large_image`，标题、描述、分享图与 Open Graph 一致。添加一份 `BlogPosting`，其 `headline`、`description`、`image` 对应上述字段，`mainEntityOfPage` 指向 canonical，`author` 和 `publisher` 均为名称 `Vidou`、URL `https://vidou.ai/about/` 的 `Organization`。首发时的可见日期、`time datetime`、卡片日期、`datePublished`、`dateModified`、Sitemap `lastmod` 均用实际首次公开日期，机器字段用 ISO 日期。
-  3. 使用 `assets/vidou-blog/realistic-image-to-video-motion/` 中的四张 JPEG，发布到 `https://vidou.ai/images/blog/` 下的同名路径。
-     - Hero 为 `realistic-motion-hero.jpg`（1536×864）和 `realistic-motion-hero-768w.jpg`（768×432）。放在 H1 后、正文前，同时作为卡片与分享图，用于展示窗帘运动和稳定背景的关系。Alt 为 `Linen curtain lifting beside an open window in morning light`。
-     - 正文图为 `realistic-motion-contact-sheet.jpg`（1536×864）和 `realistic-motion-contact-sheet-768w.jpg`（768×432）。放在 `Give the Action a Start, a Peak, and an End` 中指定位置，用于说明三个动作观察点。Alt 为 `Three prints showing a linen curtain at rest, lifted, and settling`。图注按定稿。
-     - 两组声明 `width=1536` 和 `height=864`，提供 768w 与 1536w 的 `srcset`，沿用现有文章的 `sizes`。Hero 优先加载，正文图延迟加载。素材缺失或不符时退回任务。
-     - 内置 ImageGen 提示词。Hero 为 `Use case: photorealistic-natural. Wide 16:9 editorial hero photograph for a realistic motion tutorial. A cream linen curtain bends slightly into a quiet room through an open window, its top attachment and lower hem visible. Morning side light, an unmoving window frame and a small dark wooden table provide straight visual references. Architectural photography, tactile fabric and restrained warm colors. One subtle sweep of cloth, no text, logos, interface or before-and-after device.`。正文图为 `Use case: scientific-educational. Wide 16:9 editorial photograph of three physical contact prints laid left to right on a light oak desk. Each print shows an identical locked view of a cream linen curtain attached above an open window. First hangs near rest, middle bows slightly inward, last eases back toward rest. Fixed vertical window frame and small dark table identical in all three prints. Illustrative study of onset, peak and settling, not a product output. Clear separation, natural light, no text, arrows, logos or interface.`。
-  4. 下方标题、正文、链接、提示词及图注均为发布定稿。正文工具锚文本为 `free Image to Video generator`，结尾按钮为 `Try a Natural Motion Prompt`，两者均指向 `https://vidou.ai/#image-to-video`。
+  1. 以下 SEO、标题、正文、表格、图注、提示词、披露、链接及按钮均为发布定稿，逐字集成。若事实与线上不符或素材缺失、损坏、规格不符，停止并退回，不自行改稿、补图或替换。
+  2. Slug 为 `source-image-checklist-for-ai-video`，Canonical 为上述新文绝对地址。Title 为 `Source Image Checklist for AI Video | Framing and Resolution`，Meta Description 和列表摘要为 `Check photo resolution after cropping, leave room for motion and spot hidden edges before making an AI video. See when to recrop, change the action or reshoot.`。H1 使用定稿首行，仅渲染一次。分类 `Guide`，阅读时长 `7 min read`，显示 `By Vidou`，署名链接到 `https://vidou.ai/about/`。
+  3. 沿用面包屑。Open Graph 使用 `og:type=article`，`og:title` 同 H1，`og:description` 同 Meta Description，`og:url` 同 Canonical，`og:image` 为 `https://vidou.ai/images/blog/source-image-fox.jpg`，宽高 1536×864，alt 同封面。Twitter Card 为 `summary_large_image`，title、description、image、image:alt 与 OG 对应字段一致。输出一份 `BlogPosting`，headline、description、image、mainEntityOfPage 分别使用 H1、Meta Description、封面绝对 URL、Canonical，author 和 publisher 均为名称 Vidou、url 为上述 About 地址的 Organization。可见日期、列表日期、time、datePublished、dateModified、Sitemap lastmod 对齐实际首发日，机器字段用 ISO 日期。将新文加入列表及 Sitemap。
+  4. 将 `assets/vidou-blog/source-image-checklist-for-ai-video/` 的以下 JPEG 原样发布到 `https://vidou.ai/images/blog/` 下，保留文件名。每组分别为 1536×864、768×432，明确 width、height、1536w 与 768w 的 srcset，sizes 沿用同版文章，移动端表格正常换行。
+     - 封面 `source-image-fox.jpg`、`source-image-fox-768w.jpg` 放在署名日期后、首段前，展示狐狸前方的运动空间，完整显示尾尖，优先加载，同步用于列表和分享。Alt 为 `Red fox facing right with open snow ahead and its tail near the left edge`。
+     - 正文图 `source-image-mug.jpg`、`source-image-mug-768w.jpg` 仅在定稿图片位置延迟加载，展示杯柄内缘与杯底接触线，alt 和图注照录。
+  5. 正文仅 `free Image to Video generator` 一个工具锚文本。文末 `Animate Your Photo` 渲染为按钮，两者都指向首页 `https://vidou.ai/#image-to-video`，适用于首次上传。中段加粗提示保留纯文本，图片不加链接。
+  6. 新文可访问后，在以下旧文指定小节末各加一句，保留原发布日期和已有链接。仅新增回链不刷新旧文发布日期。
+     - `/blog/how-to-animate-a-photo-with-ai/` 的 `Step 1: Choose a Photo That Is Easy to Animate` 末尾添加 `Before uploading, use the [source image checklist for AI video](https://vidou.ai/blog/source-image-checklist-for-ai-video/) to see how much of the photo survives your crop.`
+     - `/blog/realistic-image-to-video-motion/` 的 `Choose a Source That Already Explains the Action` 末尾添加 `Use this [source image checklist](https://vidou.ai/blog/source-image-checklist-for-ai-video/) to check whether the last position of the movement fits inside your frame.`
 
 ```markdown
-# How to Make AI Image to Video Motion Look More Realistic
+# Source Image Checklist for AI Video: Resolution, Framing and Subject Space
 
-Start with an action the source image can support. Give it a clear beginning and ending, keep the points of contact visible, and hold the camera still for the first draft. A curtain that lifts once and settles beside a stable window frame is easier to evaluate than a shot where the curtain, camera, sunlight, and entire room all move at once.
+Choose the photo that still shows the whole action after you crop it for the video. Check the smallest detail that matters, the edge the subject will move toward, and the point where it touches the ground or another object. If any of those disappear, change the crop or choose a different shot before you upload.
 
-Use the steps below when a clip looks smooth but still feels weightless, mechanical, or oddly timed. For a broader diagnosis of faces, flicker, and framing failures, see [common Image to Video problems and fixes](https://vidou.ai/blog/image-to-video-problems-fixes/).
+Look at the fox above. There’s plenty of snow in front of its nose, but its tail almost touches the left edge. You have room for a step to the right. A wide sweep of the tail to the left would take it out of frame. The same photo earns two different answers depending on what you want to move.
 
-## Choose a Source That Already Explains the Action
+## Run these five checks before uploading
 
-Inspect the still for three things: the moving part, the surface or point that supports it, and the space it can move into. In the curtain example, those are the loose hem, the attached top edge, and the open space beside the window. For a portrait, they might be the eyes, the visible head angle, and the space in the direction of the gaze.
+Open a copy of the original in a photo editor. Set the crop to the shape of your finished video and leave the crop handles visible while you work.
 
-A clear photograph can still be a poor fit for a specific action. A mug with the handle hidden gives you little reference for a hand picking it up by the handle. A posed runner cropped at the knees leaves the footfalls out of view. Change the action to fit what you can see, or choose a new source that shows the missing contact. Decide this before spending attempts on prompt changes.
-
-## Give the Action a Start, a Peak, and an End
-
-Describe the motion as a short event. For a gust of air, the fabric starts near rest, lifts, and falls back toward its original position. For a head turn, the eyes can shift first and the head can follow slightly before pausing. The beginning and ending give you concrete moments to inspect when you replay the clip.
-
-![Three prints showing a linen curtain at rest, lifted, and settling](https://vidou.ai/images/blog/realistic-motion-contact-sheet.jpg)
-
-*Watch the loose hem change position while the curtain stays attached above.*
-
-Try the curtain as a single action:
-
-> A light breeze lifts the loose curtain hem slightly into the room once. The fabric falls back gradually and settles. Keep the top edge attached to the rod and the window frame fixed. Static camera.
-
-If the curtain swings repeatedly, make the ending more explicit: “The loose hem returns toward rest and stays nearly still.” If it snaps at the peak, ask for a smaller lift with a gradual change of direction. Treat these as two separate revisions so you can see which change helps.
-
-## Check Weight and Contact
-
-Pick the visual clue that tells the viewer where the weight is. On a table, it is often the relationship between an object's base and the surface beneath it. In a standing portrait, it may be a planted foot. For a hanging object, inspect its attachment point. Pause at the moment of most movement and check that the clue still makes sense.
-
-| What you see | What to inspect | First revision to try |
+| Check | What to look for | What to do if it fails |
 | --- | --- | --- |
-| A mug seems to float | The gap beneath the base and its relationship to the tabletop | Keep the mug planted and move only the steam |
-| A stationary person appears to slide | Foot placement relative to a floor seam | Keep the feet planted and reduce the body motion to a slight weight shift |
-| A hanging curtain stretches at the top | The attachment points and top edge | Keep the top attached and reduce the movement to the loose hem |
-| The whole room seems to bend | Window frames, table edges, and other fixed lines | Lock the camera and remove the background movement request |
+| Resolution | The smallest essential detail is distinct at actual size. | Find the original file or use a closer shot. |
+| Framing | The crop includes the start and intended end of the action. | Slide the crop toward the destination. |
+| Subject space | There’s a clear path between those two positions. | Shorten the movement or use a wider view. |
+| Separation | You can trace the moving edge against the background. | Choose a frame with less overlap. |
+| Contact | You can see where the subject rests, grips or pivots. | Pick an angle that reveals the support. |
 
-Changing the action is often the fastest way to salvage the shot. If the scene needs a mug being set down, use a source where the mug, hand, and landing area are clearly visible. If the shot only needs a sense of warmth, a resting mug and thinning steam can communicate that with fewer moving parts.
+If you’re still deciding where the clip will appear, use this [guide to AI video aspect ratios](https://vidou.ai/blog/ai-video-aspect-ratio/) to pick a frame shape first. Keep a separate crop for each version you plan to make.
 
-## Add Secondary Motion After the First Pass
+## Measure the pixels left after cropping
 
-Give the viewer one change to notice first. A person shifts their gaze, then a loose strand of hair moves slightly. A breeze lifts a curtain and the hem continues to sway briefly as the rest of the fabric slows. A follow-on movement should fit the action's cause and scale. A head turn in a quiet room gives little reason for the background lighting to pulse.
+Suppose you have a landscape photo that measures 4000 × 3000 pixels. You want a vertical 9:16 clip. Keeping the full height gives you a strip about 1688 pixels wide. You can slide that strip left or right, but you lose more than half the original width either way.
 
-Use a fixed part of the frame as a reference while reviewing. For example, compare the moving curtain with the window bar. If both shift with the camera locked, the scene has started to drift. If the fixed background stays stable and only the fabric looks abrupt, change the timing instruction. For a shot that needs deliberate camera motion, the [Image to Video camera movement guide](https://vidou.ai/blog/best-camera-movements-ai-image-to-video/) explains how to choose a move the visible scene has room to support.
+Now suppose the fox measures 1900 pixels from tail to nose in that original. Even with perfect focus and a generous file size, the full animal won’t fit inside the vertical strip. You can work that out before opening a video tool.
 
-## Test One Change at a Time
+Here’s how to repeat the calculation for a tall crop of your own.
 
-Write one sentence for the action and a second for the anchors that must stay visible. The [Image to Video prompt guide](https://vidou.ai/blog/image-to-video-prompt-guide/) breaks down the longer version of that structure. For a quick draft, try the curtain prompt in Vidou's [free Image to Video generator](https://vidou.ai/#image-to-video) with a source showing both the hem and its attachment.
+1. Read the original height in pixels from the file information.
+2. Multiply that height by the width of the target ratio and divide by its height. For a 9:16 crop, multiply by 9 and divide by 16.
+3. Set the crop box to that width and the full image height. Check what falls outside it.
 
-**Before you retry, write down the first moment that feels wrong.** For example, “The hem jumps when it reverses,” gives you a change to test. “Make it more cinematic” leaves the revision open to changes in the whole shot.
+For a wide crop from a tall photo, start with the original width instead. A 2400 pixel wide portrait gives you 1350 pixels of height for a 16:9 frame. Move that shallow rectangle up and down. Can you keep both the dancer’s raised hands and the floor under their feet?
 
-1. Save the source, the current prompt, and the baseline clip.
-2. Watch at normal speed and note whether the problem starts as motion begins, at its widest point, or as it ends.
-3. Change one part of the prompt. Reduce the movement's range, specify its ending, or name a contact point to preserve.
-4. Keep the source and other instructions the same. Compare the new take at the event you flagged. Repeat a promising prompt if variations between takes make the result hard to judge.
+These numbers describe the space available in your file. They say nothing about an uploader’s minimum dimensions or the resolution of a finished clip.
 
-A fixed-camera baseline can sometimes show that the subject already carries the shot. If you later try a camera move, review the same action again. Check whether framing and focus still give the viewer a clear view of the moment that matters.
+### Inspect one small detail at 100%
 
-## Decide What the Shot Can Do in the Edit
+View the cropped copy at 100% zoom. Pick a detail you’ll need to recognize during playback, such as the gap between two fingers, the corner of an eye or a small letter on a bottle. Look for doubled outlines, square patches of color or a bright fringe around the edge.
 
-Review the clip in the context where it will appear. A slight sway may be enough for the background of a title card. A shot meant to explain a product action needs the relevant hand or contact point to remain readable. Watch the last part as closely as the first. A detail that changes just before a cut can draw attention away from the next shot.
+Then check the same spot in the original. If the letter looks clean there but breaks up in a copy saved from a message, make a fresh crop from the original. If you can’t read it in either file, try a closer photograph. Enlarging a blurry label gives you a bigger label to inspect, with no reliable way to verify the missing letters.
 
-If a minor flaw appears in an unused tail, trim the clip and check that the action still lands naturally. If the main action loses contact or changes the subject's shape, simplify it or choose a clearer source. Keep the version whose movement reads clearly at normal speed and supports the purpose of the shot.
+## Leave space in the direction of travel
 
-[Try a Natural Motion Prompt](https://vidou.ai/#image-to-video)
+Picture the last frame. Place a fingertip where the fox’s nose should finish. Now look down at the ground directly below that spot. A branch, a rock or a sudden drop in the snow might interrupt the step even when the space at head height looks clear.
 
-*Editorial note. This guide and its illustrations were prepared with AI assistance. The sample prompts describe intended actions. The images illustrate the review method and do not show measured or generated Vidou video results.*
+For a simple way to preview the move, duplicate the photo as a layer in your editor. Lower the top layer’s opacity until you can see both copies. Slide the upper copy a short distance to the right and check the two outlines against the crop. Ignore the doubled background. You’re using the second outline to estimate how much room the animal takes up at the end.
+
+This works for a rough position check. A walking fox will bend its legs and shift its weight. Leave a little extra space for the paw that reaches forward. For a rotating object, check the widest point of the turn as well. An umbrella can fit when closed and extend beyond both sides of the frame as it opens.
+
+**Pause here and try a tighter crop.** If the fox’s head and shoulders fill the frame, what action still fits? An ear turning toward a sound gives you a usable portrait idea even when the full step is gone.
+
+## Trace the outline and the point of contact
+
+![A teal mug on an oak table with a clear handle opening and space above the rim](/images/blog/source-image-mug.jpg)
+
+*Follow the inside of the handle, then the dark line where the mug meets the table. Both give you a shape to check during playback.*
+
+Imagine you want a thin curl of steam above this mug. Cover the empty wall above the rim with your hand. That’s what you lose when you crop tightly around the cup. Restore enough wall to see the curl rise and fade, and keep a narrow strip of wood below the base so you can tell if the mug lifts.
+
+Now trace the inside of the handle with your eyes. The wall is visible through the opening. If a second cup sat directly behind it, the two rims might cross that small gap. When choosing between photos, look for one where you can follow the entire inner curve without switching from one object to the other.
+
+The same check applies to a portrait. Follow the jaw from the ear to the chin. If a dark scarf blends into the jawline, look through adjacent photos for a slight change in angle that opens a gap. For a blink, give priority to the eyelids. For a nod, pay closer attention to the chin and collar.
+
+## Decide whether to recrop, change the action or reshoot
+
+Say you’ve photographed a bicycle leaning against a wall. You want the front wheel to spin. The tire fits inside the frame, but a parked car hides the bottom third of the wheel.
+
+- **Recrop** if the whole wheel is visible in the original and only your chosen frame cuts it off.
+- **Change the action** if the photo is irreplaceable. A ribbon on the handlebar could flutter while the bicycle stays still.
+- **Reshoot** if the wheel is the point of the clip. Move until you can see the rim all the way around, then lift the front tire clear of the ground on a visible stand so it can spin freely.
+
+This decision gets easier when you write down what the viewer must see. For a bicycle repair tutorial, a fluttering ribbon won’t explain how to check a wheel. For a quiet street scene, it might be all the movement you need.
+
+## Check the first clip against the still
+
+Keep the cropped photo open beside the [free Image to Video generator](https://vidou.ai/#image-to-video) so you can refer to it as you describe one action. For the mug, try this prompt.
+
+> A thin wisp of steam rises from the center of the mug, bends gently to the right and fades. The mug rests on the table. The camera stays still.
+
+Pause the clip where the steam bends farthest. Can you still see the wall above it? Does the opening in the handle keep its shape? Is the base still touching the same patch of wood?
+
+If the steam runs out of room, go back to the original and include more wall. Keep the prompt unchanged for that attempt. If the still has plenty of room and the cup itself changes shape, use the [Image to Video troubleshooting guide](https://vidou.ai/blog/image-to-video-problems-fixes/) to narrow down the problem. If the shapes hold but the steam stops abruptly, work on [making the motion look more realistic](https://vidou.ai/blog/realistic-image-to-video-motion/).
+
+*AI assisted with the writing and created the two still illustrations. The crop calculations use hypothetical file dimensions. The prompt is an example, and the illustrations do not show Vidou video results.*
+
+[Animate Your Photo](https://vidou.ai/#image-to-video)
 ```
 
-  5. 将本文加入 Blog 列表，使用指定 Hero、标题、分类、阅读时长、真实日期和摘要 `Make motion feel more believable by planning the action’s timing, preserving contact points, and fixing one visible issue at a time.` 卡片链接到 canonical。将 canonical 加入 XML Sitemap。
-  6. 发布后在以下现有英文小节各追加一句反向链接，保留旧文原发布日期，按真实修改时间更新修改日期与 Sitemap。
-     - `https://vidou.ai/blog/image-to-video-problems-fixes/` 的 `7. The Motion Is Too Strong or Chaotic` 小节末尾追加 `For help checking timing and contact points, read [how to make Image to Video motion look more realistic](https://vidou.ai/blog/realistic-image-to-video-motion/).`
-     - `https://vidou.ai/blog/image-to-video-prompt-guide/` 的 `Revise One Variable at a Time` 小节末尾追加 `Use this [realistic Image to Video motion guide](https://vidou.ai/blog/realistic-image-to-video-motion/) to decide which part of a movement to revise first.`
-- 验收标准：英文正文按定稿上线，目标返回 HTTP 200 且可索引，canonical、署名、日期、SEO 与结构化数据一致。正文仅有 1 个工具锚文本和 1 个同目标 CTA，3 条 Blog 内链与两处反向内链有效，列表和 Sitemap 更新。四张 JPEG 可访问，桌面和 390px 视口图片比例稳定，表格可读且页面无横向溢出。
-- 不要修改：其他博客、工具、导航、Footer、定价与登录。不得改写定稿、替换配图、额外添加工具链接或新增 Changelog 条目。发现线上事实与文案冲突时退回任务。
+- 验收标准：新文 URL 返回 200、可索引、Canonical 自指，列表和 Sitemap 各收录一次。核对署名、日期、分享字段与结构化数据。桌面和手机页面无横向溢出，两组图片清晰、无裁切、加载策略正确。正文三条博客链接可达，两个旧文回链生效，唯一正文工具链接与末尾按钮均定位至首页工具区。
+- 不要修改：其他文章、工具界面、首页、全站导航、既有 URL、公共模板与无关内容。
