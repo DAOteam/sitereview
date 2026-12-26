@@ -33,7 +33,7 @@ The recommendation/verification AI owns `sites/*.md`.
 
 For every audit:
 
-1. Read the selected website file and the current public production site.
+1. Read the selected website file and the verification environment explicitly named by the user. Use public production by default. Before checking the site, clear the browser cache in an isolated audit session, disable its HTTP cache, and bypass service workers. If the deployed version is disputed, compare the normal URL of that environment with a fresh request using cache revalidation headers and a unique query parameter.
 2. Check every existing task against the live site.
 3. Delete completed or no-longer-relevant tasks completely.
 4. Keep unresolved tasks, rewriting partially completed tasks to contain only the remaining work.
@@ -44,7 +44,7 @@ For every audit:
 9. When approved implementation work includes a significant user-facing update, include exactly one approved task to update the public changelog for that release batch. Do not create a changelog task for routine image replacements, copy or typo corrections, metadata-only SEO changes, minor visual adjustments, internal refactors, or ordinary maintenance. Keep an applicable changelog task until its entry is verified online, even if the other work is already complete; remove it only after verification.
 10. If nothing remains, keep the website file and write `当前没有待办事项。`
 
-Public production is the source of truth for live verification. Source code, commits, branches, Pull Requests, chats, and implementation claims cannot prove that a task is complete.
+The selected environment is the source of truth for verification. For a preview-only audit, check only the requested preview and remove tasks that pass there; production release status is outside that audit. Source code, commits, branches, Pull Requests, chats, and implementation claims cannot prove that a task is complete.
 
 For BGRemove, never inspect or use `DAOteam/bgremove` to determine audit findings or production status.
 
