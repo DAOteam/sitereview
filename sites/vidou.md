@@ -6,225 +6,128 @@ changelog_url: "not_established"
 delivery_method: "not_established"
 target_repository: "not_established"
 default_branch: "not_established"
-updated_at: "2026-12-23"
+updated_at: "2026-12-26"
 ---
 
 # Vidou 当前待办事项
 
 ## 已批准任务
 
-### 发布博客文章 25 Cinematic Image to Video Prompts
+### 发布博客文章 How to Stop AI Video Flickering
 
 - 优先级：P1
-- 页面或界面：`https://vidou.ai/blog/cinematic-image-to-video-prompts/`、Blog 列表、XML Sitemap 和下列两篇旧文。
-- 当前问题与线上证据：新文地址返回 404。现有提示词指南、自然动作范例和运镜文章分别讲写法、动作和镜头选择，本篇提供按叙事目的分组的 25 个电影感镜头提示词，演示同一场景的横竖构图和跨镜头剪辑。
+- 页面或界面：`https://vidou.ai/blog/how-to-stop-ai-video-flickering/`、Blog 列表、XML Sitemap 及下方两篇旧文。
+- 当前问题与线上证据：新文地址返回 404。现有常见问题指南在第 5 节简述闪烁与抖动，本篇帮助读者定位首次出现闪烁的版本，再区分整体亮度、局部纹理和轮廓变化，并演示如何单独简化原图中的干扰纹理。
 - 修改要求：
-  1. 以下英文标题、元数据、正文、25 段提示词、图注、披露、链接、按钮和回链均为发布定稿。沿用英文 Blog 模板和面包屑，逐字集成。若事实与线上冲突或素材缺失、损坏、规格不符，停止并退回，不自行改稿、生成或替换素材。
-  2. Slug 为 `cinematic-image-to-video-prompts`，Canonical 为 `https://vidou.ai/blog/cinematic-image-to-video-prompts/`。Title 为 `25 Cinematic Image to Video Prompts for Storytelling | Vidou`。Meta Description 与卡片摘要为 `Try 25 cinematic Image to Video prompts for suspense, reveals, subtle gestures, changing light and match cuts. Each includes a tip for choosing a source photo.`。H1 仅渲染定稿首行一次。分类 `Guide`，阅读时长 `9 min read`。显示 `By Vidou`，作者链接到 `https://vidou.ai/about/`。
-  3. Open Graph 设置 og:type 为 article、og:title 同 H1、og:description 同 Meta Description、og:url 同 Canonical、og:image 为 `https://vidou.ai/images/blog/cinematic-station.jpg`，宽高 1536×864，alt 同封面。Twitter Card 使用 summary_large_image，title、description、image、image:alt 同 OG。输出一份 BlogPosting，headline、description、image、mainEntityOfPage 对应 H1、Meta Description、封面绝对 URL、Canonical。author 和 publisher 均为名称 Vidou、url 为上述 About 地址的 Organization。将新文加入列表及 Sitemap。可见日期、列表日期、time、datePublished、dateModified、分享日期及 Sitemap lastmod 使用实际首次公开日期，机器字段使用 ISO 格式。
-  4. 将 `assets/vidou-blog/cinematic-image-to-video-prompts/` 下四张 JPEG 原样发布到 `https://vidou.ai/images/blog/`，文件名不变。每组依次为 1536×864 和 768×432，声明 width、height、1536w 和 768w 的 srcset，sizes 沿用现有模板。
-     - 封面 `cinematic-station.jpg` 和 `cinematic-station-768w.jpg` 放在 H1 后、首段前，展示前两个提示词的旅客和轨道弯道。优先加载，兼作列表和分享图。Alt 为 `A traveler in a yellow raincoat watches empty tracks curve along a misty coast at dusk`。
-     - 正文图 `cinematic-match.jpg` 和 `cinematic-match-768w.jpg` 放在定稿标记处，演示第 21 和 22 条的形状匹配剪辑，保留完整双联画，延迟加载，alt 和图注照录。
-  5. 各提示词使用独立引用块，保留编号和选图说明。正文唯一工具锚文本为 `advanced Image to Video workspace`，末尾 `Create a Cinematic Shot` 渲染成独立按钮，均链接至 `https://vidou.ai/image-to-video/`。中段加粗提示及图片不加链接。
-  6. 新文可访问后，在以下两篇旧文指定小节末各添加一句，保留原发布日期及已有链接，不因增加回链刷新日期。
-     - `/blog/image-to-video-prompt-guide/` 的 `A Reusable Motion Prompt Template` 末尾添加 `For scenes built around suspense, gestures or a cut between shots, try these [25 cinematic Image to Video prompts](https://vidou.ai/blog/cinematic-image-to-video-prompts/).`
-     - `/blog/best-camera-movements-ai-image-to-video/` 的 `1. Static Camera: Best for Stability` 末尾添加 `See how a fixed camera can build suspense in these [cinematic prompts for a railway platform and a quiet hallway](https://vidou.ai/blog/cinematic-image-to-video-prompts/).`
+  1. 下方英文标题、元数据、正文、表格、提示词、图注、披露、链接、按钮和回链均为发布定稿，按现有英文 Blog 模板逐字集成。若发现事实与线上冲突或素材缺失、损坏、规格不符，停止并退回，不自行改写、生成或替换素材。
+  2. Slug 为 `how-to-stop-ai-video-flickering`，Canonical 为 `https://vidou.ai/blog/how-to-stop-ai-video-flickering/`。Title 为 `How to Stop AI Video Flickering and Texture Shimmer | Vidou`。Meta Description 与列表摘要为 `Find where AI video flickering starts, tell brightness pulses from texture shimmer and fix the source image, motion prompt or export that needs attention.`。H1 只渲染定稿首行一次，分类 `Guide`，阅读时长 `7 min read`，显示 `By Vidou`，作者指向 `https://vidou.ai/about/`。保留面包屑。
+  3. Open Graph 使用 og:type 为 article、og:title 同 H1、og:description 同 Meta Description、og:url 同 Canonical、og:image 为 `https://vidou.ai/images/blog/flicker-vase.jpg`，宽高 1536×864，alt 同封面。Twitter Card 使用 summary_large_image，title、description、image、image:alt 同 OG。输出一份 BlogPosting，headline、description、image、mainEntityOfPage 分别对应 H1、Meta Description、封面绝对 URL、Canonical。author 和 publisher 均为名称 Vidou、url 为上述 About 地址的 Organization。列表和 Sitemap 各加入一次新文。可见日期、列表日期、time、datePublished、dateModified、分享日期和 Sitemap lastmod 均采用实际首次公开日期，机器字段用 ISO 格式。
+  4. 将 `assets/vidou-blog/how-to-stop-ai-video-flickering/` 中四张 JPEG 原样发布到 `https://vidou.ai/images/blog/`，文件名不变。每组依次为 1536×864、768×432，声明 width、height、1536w 和 768w 的 srcset，sizes 沿用既有文章模板。
+     - 封面 `flicker-vase.jpg`、`flicker-vase-768w.jpg` 放在 H1 后首段前，呈现需要观察的墙面、布纹和瓶口，优先加载，兼作列表和分享图。Alt 为 `Terracotta vase with an olive twig on a striped towel against a pale green wall`。
+     - 正文图 `flicker-pulse.jpg`、`flicker-pulse-768w.jpg` 放在正文标记处，按定稿 alt 和图注渲染一次，延迟加载，完整显示三格静态亮度变化示意，不做闪动动画。
+  5. 正文唯一工具锚文本为 `AI Image Editor`，末尾 `Edit Your Source Image` 渲染为独立按钮，两者均指向 `https://vidou.ai/image-edit/`。保留原图预处理的用途说明。正文中段加粗提示和图片均不加链接。三段提示词各自使用独立引用块。
+  6. 新文可访问后，在以下两篇旧文对应小节末各添加一句，保留原发布日期和已有链接，不因新增回链单独刷新日期。
+     - `/blog/image-to-video-problems-fixes/` 的 `5. The Video Flickers or Jitters` 末尾添加 `For a closer look at brightness pulses and shimmering textures, follow this guide to [stopping AI video flickering](https://vidou.ai/blog/how-to-stop-ai-video-flickering/).`
+     - `/blog/source-image-checklist-for-ai-video/` 的 `Inspect one small detail at 100%` 末尾添加 `If a pattern looks sharp in the still but sparkles in motion, learn how to [trace flicker back to the source image or export](https://vidou.ai/blog/how-to-stop-ai-video-flickering/).`
 
 ```markdown
-# 25 Cinematic Image to Video Prompts
+# How to Stop AI Video Flickering
 
-Look at the empty bend in the tracks above. If the traveler turns toward it, we expect a train. If the traveler lowers their head while the lights keep burning, we wonder whether the last one has already gone. Same photograph, different story.
+Pause just before the flash and step through the next few frames. If the whole picture gets brighter and darker, try a fixed camera and steady lighting. If only a fine pattern shimmers, check that detail in the source image. If the original clip looks clean and the flicker appears after editing, start with the export.
 
-These 25 cinematic Image to Video prompts are grouped by what you want the audience to feel or notice. Each entry starts with a cue for choosing a still. Copy the quoted text, swap in details from your picture and decide where you want the shot to end.
+You can make that first decision without generating another video. All you need is the original clip, a player or editor that lets you step one frame at a time, and a few seconds around the problem.
 
-## Choose the frame before the movement
+## Find the first version that flickers
 
-For the station photo, try 16:9 if you want to hold the traveler and the distant curve in the same frame. For a 9:16 version, crop a copy around the traveler and the nearest lamp. Now the bend may be gone. Give the viewer a reason to watch the traveler’s shoulders instead.
+Imagine you made a short clip from the vase photo above. The olive leaves are supposed to sway once. When you preview the finished post on your phone, something near the bottom of the picture seems to sparkle.
 
-In Vidou’s [advanced Image to Video workspace](https://vidou.ai/image-to-video/), sign in, upload your still and select the aspect ratio that fits your composition. If you plan to cut two shots together, choose the same ratio and resolution for both. Review the displayed credit requirement before generating each clip.
+Before rewriting the prompt, line up the versions you have. Find the same moment in each one using a visible event, such as the top leaf reaching its farthest point to the left. A timestamp can be misleading if you trimmed the beginning of the shot.
 
-The camera directions below go in the prompt. They describe the shot you want, and the result can vary. For a breakdown of how to combine an action with a stopping point, see the [Image to Video prompt guide](https://vidou.ai/blog/image-to-video-prompt-guide/).
+| Where you first see the problem | What to check next |
+| --- | --- |
+| Original generated clip | Check the wall, towel and vase rim as described below. |
+| Editing timeline | Disable the most recent effect and replay the same section. |
+| Exported file | Export a short section with the original clip’s dimensions and frame rate. |
+| Uploaded post or one player | Play the local export on the same device at a similar size. |
 
-## Build anticipation
+Keep the earliest clean version. If a local export looks fine and the posted copy flashes, making another clip from the same photo puts you several steps away from the point where the problem appeared.
 
-### 1. The train around the bend
+## Check three places in the same frames
 
-Use a wide view with a person on one side and an empty stretch of track on the other.
+Find one frame that looks wrong. Look at the frame immediately before it and the one immediately after it. If the change takes longer, step farther in each direction until you can see where it starts and ends.
 
-> Hold the camera under the canopy. The traveler lifts their chin slightly toward the curve and waits. Keep the rails empty and the platform lamps steady. Linger on the bend for one quiet beat.
+![Three views of a terracotta vase with the wall, vase and towel brighter in the middle panel](/images/blog/flicker-pulse.jpg)
 
-### 2. The last departure
+*Illustration of a brightness pulse. Compare the wall first, then the shaded side of the vase. Both brighten in the middle panel and darken again on the right.*
 
-Try the vertical crop of the same station. Keep the hood and backpack straps visible.
+### 1. Watch a plain patch of wall
 
-> Frame the traveler from behind. Their shoulders sink slowly as they breathe out. The backpack settles with them. Hold the frame still as a few drops slip from the edge of the hood.
+Pick a spot away from the leaf shadow. Does it get lighter at the same instant as the dark side of the vase and the wood along the bottom edge? If those separate areas rise and fall together, treat the problem as a change in overall brightness.
 
-### 3. Someone in the hall
+Now look at the shadow itself. A leaf turning toward the light can move its shadow across the wall. If the shadow follows the leaf and the rest of the wall stays steady, you may want to keep that movement. It tells the viewer which direction the light is coming from.
 
-Choose a closed door with a thin strip of light underneath. Keep the floor in view.
+### 2. Follow one stripe on the towel
 
-> From floor level, watch a shadow cross the strip of light from left to right. It stops halfway across the doorway. The handle stays perfectly still. Hold on the interrupted line of light.
+Choose a dark stripe where it bends over the front fold. Follow it through the same frames. Does it briefly split into two, disappear or trade places with a neighboring line while the fold stays put? That points to a local texture problem.
 
-### 4. A signal at sea
+View the file at its actual pixel size, then at the size you plan to publish. If the sparkle appears only in the smaller view, check a short export at that delivery size before changing the photo. A preview at full size can hide the very problem your audience will see.
 
-Find a distant lighthouse with a visible beam and enough dark water to show its reflection.
+### 3. Trace the rim of the vase
 
-> A narrow beam sweeps slowly across the mist. Its reflection briefly catches a patch of water near the camera and slips away. Keep the lighthouse fixed against the dark headland.
+Watch the distance between the stem and the inside edge of the rim. If the opening becomes narrower and wider while the stem stays put, the vase is changing shape. If the rim, table edge and wall all jump sideways together, the whole view is shifting.
 
-### 5. The unanswered call
+Those two problems call for different fixes. For a changing outline, simplify the action near the rim. For a jumping view, remove camera movement from the next attempt. The [guide to common Image to Video problems](https://vidou.ai/blog/image-to-video-problems-fixes/) also covers changes to faces, hands and backgrounds.
 
-Start with a phone resting face down near the edge of a wooden table.
+## If the whole picture pulses, simplify the lighting
 
-> Keep the camera close to the tabletop. The phone vibrates twice, shifting a fraction toward the edge with each pulse. It comes to rest with all four corners still on the wood.
+Read the prompt once just for words that invite the light to change. A request for “sunlight dancing through leaves” gives the scene a reason to brighten and dim. Decide whether that effect matters more than seeing one small movement clearly.
 
-## Reveal something already in the picture
+For the vase, suppose the original direction was this.
 
-A reveal can be as small as a shift in focus. If you want to move past a foreground object, check how much of the background is already visible. This guide to [camera movements for Image to Video](https://vidou.ai/blog/best-camera-movements-ai-image-to-video/) explains how to judge the available space.
+> A slow push toward the vase as sunlight flickers through trees and the olive leaves sway in a breeze.
 
-### 6. A face beyond the rain
+If the brightness is the main distraction, keep the camera move for the first revision and change only the lighting direction.
 
-Use a window portrait with clear droplets and a recognizable face behind the pane.
+> A slow push toward the vase as the olive leaves sway in a breeze. Soft daylight comes steadily from the left. The pale wall keeps the same brightness throughout the shot.
 
-> Begin with the rain beads sharp. Let focus travel slowly through the glass to the person’s eyes. The drops soften into small points of light. Hold the gaze and keep the camera still.
+If the wall still pulses, try the same wording with “The camera stays still” in place of the push. Keep the source file, crop and output settings unchanged. A single clean take gives you something usable, though it can’t tell you for certain which instruction made the difference.
 
-### 7. The second cup
+**Stop and replay the shot at normal speed.** Can you follow the leaf without being drawn to the wall? If so, check the ending before spending another attempt on a fault you only notice while stepping through frames.
 
-Look for two cups at opposite ends of a breakfast table, with one empty chair visible.
+## If one texture shimmers, change the smallest possible area
 
-> Start on the steaming cup in the foreground. Pan gently across the tabletop toward the untouched second cup. Stop with the empty chair just above its rim. Leave both cups in place.
+First check the original still. Zoom in on the fold. If the stripes already break into small blocks there, look for a cleaner copy of the photo. The [source image checklist for AI video](https://vidou.ai/blog/source-image-checklist-for-ai-video/) explains how to check what detail survives a crop.
 
-### 8. The mountain crossing
+If the source is sharp, decide whether the pattern belongs to the subject. In a shop video for the vase, the towel may be a prop you can change. In an ad for the towel, its stripe spacing and color are part of what someone is buying.
 
-Pick a ridge with a patch of low cloud partly covering a visible trail.
+For the vase shot, sign in to Vidou’s [AI Image Editor](https://vidou.ai/image-edit/), upload a copy of the original still and describe one change. Choose the same aspect ratio as your working crop and review the displayed credit requirement. This step prepares a new source photo for another generation. It leaves your existing video untouched.
 
-> Wind carries a thin bank of cloud across the pass. A longer stretch of the pale trail comes into view. Keep the rocky skyline steady and let the cloud thin gradually at the edge.
+> Replace the navy stripes on the folded towel with plain cream fabric. Keep the fold, the vase base, the olive twig, the wall color and the direction of the shadow unchanged.
 
-### 9. A familiar silhouette
+Compare the edited still with the original before animating it. Check where the vase meets the fabric. If the bottom looks flatter, the shadow has shifted or the neck has changed shape, set that edit aside. A quiet background is little help if the product looks different.
 
-Choose a backlit figure partly framed by a loose curtain. Leave the outline of one shoulder visible.
+If the towel is the product, keep the original photo. Try holding the camera still while only the leaf tips move. For a close view of the weave, cut to a separate detail photograph that shows the actual fabric.
 
-> A breeze draws the curtain away from the figure’s shoulder, briefly exposing the full outline of the coat. The cloth drifts back across the sleeve. Keep the figure motionless throughout.
+## If the problem appears after editing, isolate the step
 
-### 10. The empty auditorium
+Duplicate a short section of the timeline that contains the fault. Keep a little clean footage on both sides so you can judge the transition. Use the same player and viewing size for each export.
 
-Use a theater interior with an illuminated stage and rows of seats fading into shadow.
+1. Export the original section without effects or speed changes. Check the moment you marked earlier.
+2. If it looks clean, restore one operation at a time. Start with the crop, then add any speed change, sharpening and color adjustments in the order you used them.
+3. When the shimmer returns, turn off just that operation and export the section again. If the issue disappears, try a lighter setting or leave the operation off.
 
-> Ease backward along the center aisle. The nearest seat backs widen into the lower corners of the frame while the pool of stage light stays centered. Stop before the aisle disappears.
+Suppose the stripes look fine until you add sharpening. Compare the two exports at phone size. Look at the stripe edges and the outline of the vase together. You may find the rim already looks clear enough to use the version without extra sharpening.
 
-**Try a silent edit.** Put the station shot from prompt 1 next to the empty chair in prompt 7. Watch once with the station first, then reverse the order. Which version feels like someone is leaving home, and which feels like someone is coming back?
+## Decide how much of the clip to keep
 
-## Let a small gesture carry the scene
+A brief flash near the end might cost you only a few frames. Trim back to the last clean moment and watch the cut into the next shot. If the leaf appears to freeze halfway through a swing, try cutting at the instant it changes direction. The [guide to realistic motion](https://vidou.ai/blog/realistic-image-to-video-motion/) explains how to find a natural stopping point.
 
-### 11. A letter left unread
+When the flicker runs through the entire shot, return to the first version where you saw it. Write down the location, the visible change and the next edit in one sentence. “The wall stays steady, but the stripes sparkle after sharpening, so I’ll export without it” gives you a specific fix to verify before you start over.
 
-Choose a close view of a thumb resting against the sealed flap of an envelope.
+*AI assisted with the writing and illustrations. The vase sequence is a constructed example of a brightness change. The prompts and editing scenarios are illustrative and do not report results from a Vidou test.*
 
-> The thumb presses lightly against the flap, bending the paper a little. After a pause the pressure eases and the paper springs back. Keep the seal intact and the envelope on the desk.
-
-### 12. Recognition across a room
-
-Start with a face in three quarter view and a little space beside the eyes.
-
-> The eyes shift toward the open side of the frame. A moment later one corner of the mouth lifts into a faint smile. Keep the head angle and the soft light on the cheek steady.
-
-### 13. The swimmer’s decision
-
-Use a tight shot of bare feet on a pool edge, with both heels visible.
-
-> The swimmer rises slowly onto the balls of both feet. The toes stay planted against the tiles. Pause at the highest point, then let both heels settle back onto the same spots.
-
-### 14. The piano bench
-
-Find a pianist’s hand already resting over the keys. A side view makes the key travel easier to see.
-
-> The index finger lowers a single white key and holds it briefly. The key rises with the finger as the hand relaxes. Keep the neighboring keys level and the wrist almost still.
-
-### 15. An unfinished toast
-
-Pick a glass held just above a table with the fingers and liquid line clearly visible.
-
-> The hand lowers the glass until the base meets the table. One small ripple crosses the surface of the drink and fades. The fingers remain loosely wrapped around the glass as the shot ends.
-
-## Show time passing through light and weather
-
-### 16. Morning in the kitchen
-
-Choose a still with a band of sunlight falling across a tiled wall.
-
-> In a gentle time lapse, the bright rectangle of window light travels across two tiles and reaches the edge of a hanging copper pan. The pan catches a warm gleam. Keep the grout lines straight.
-
-### 17. A storm moving inland
-
-Look for a broad field with a visible boundary between sun and shade.
-
-> Follow the edge of a cloud shadow as it rolls across the field toward the distant barn. The barn roof goes dark last. Keep the camera planted and the horizon level.
-
-### 18. Snow after closing
-
-Use a dark storefront with one overhead light and a shallow dusting of snow.
-
-> Hold a wide view as the snowfall thickens inside the cone of light. The flakes drift diagonally toward the pavement. Keep the shop windows dark and the pool of light the same size.
-
-### 19. The end of the candle
-
-Start with a short candle and a visible wick against a dark background.
-
-> The flame narrows, leans to one side and goes out. A thin thread of smoke rises from the glowing wick. Let the nearby wall fall gently into shadow as the light fades.
-
-### 20. A tide mark
-
-Choose a low angle on a wet beach with a clear line of foam and a single shell.
-
-> The last sheet of water retreats down the sand, leaving a bright reflection around the shell. Tiny bubbles collapse along the foam line. The shell stays half buried in the same spot.
-
-## Design a cut between two shots
-
-![A brass pendulum and a setting sun framed as two circles of similar size and position](/images/blog/cinematic-match.jpg)
-
-*Line up the center of the brass disk with the center of the sun. A straight cut can take the viewer from a clock case to the open sea.*
-
-For prompts 21 and 22, use a separate source image for each shot. Bring both clips into your editor. Pause the first where the pendulum crosses the middle and place the sunset immediately after it. Toggle between the two frames. If your eye jumps sideways, shift the second crop until the circles line up.
-
-### 21. The clock before the cut
-
-Choose a frontal view of a pendulum with its resting position centered in the frame.
-
-> The brass pendulum swings a short distance to the left and returns through center in a smooth arc. A warm highlight slides over the disk. Keep the camera square to the clock case.
-
-### 22. The sun after the cut
-
-Use a long view of a large low sun with a little water visible beneath it.
-
-> Open on the round sun centered above the sea. Hold its position while small waves break up the orange reflection below. Keep the camera still long enough for the horizon to register.
-
-### 23. A passing bus
-
-Find a street photo with the side of a bus already entering from the left.
-
-> The bus continues across the frame at a steady pace. Its blue side panel fills the view for a moment as it passes close to the camera. Keep the camera fixed on the opposite pavement.
-
-### 24. A blue curtain
-
-Pair this with the bus. Cut when the blue panel fills the screen and the fabric covers most of the next shot.
-
-> The blue curtain slides to the right along its rail. A narrow stripe of daylight widens into a view of the window. The fabric gathers at the right edge and settles into folds.
-
-### 25. A glance out of frame
-
-Use a close portrait with space above the eyes. Follow it with a shot of something high up, such as the lighthouse in prompt 4.
-
-> The person glances toward the upper right corner. Their chin follows just a little. Hold their eyes on that point while the camera stays close and the background remains soft.
-
-## Find the frame worth keeping
-
-Play the shot once and pause at the instant you understand what changed. In the hallway, that’s when the shadow stops. At the piano, it might be the moment the key returns. Trim a little closer to that frame, then play the sequence again. If the next shot arrives before you can register the gesture, put a few frames back.
-
-If the action itself looks awkward, simplify it before changing the edit. Start with one of these [realistic motion prompt examples](https://vidou.ai/blog/image-to-video-prompt-examples/) and add back only the movement that tells your story.
-
-*AI assisted with the writing and illustrations. The prompts are creative starting points. The station and the paired images illustrate framing and editing ideas, and show no generated Vidou footage.*
-
-[Create a Cinematic Shot](https://vidou.ai/image-to-video/)
+[Edit Your Source Image](https://vidou.ai/image-edit/)
 ```
 
-- 验收标准：新文返回 200、可索引、Canonical 自指，列表和 Sitemap 各收录一次。核对可见署名、日期、分享字段和结构化数据。桌面与手机无横向溢出，两组配图清晰完整。25 个示例顺序正确且可选中复制，三条相关文章内链和两条旧文回链可达。正文只有一处功能页锚文本，末尾按钮与其均进入高级 Image to Video 页面。
-- 不要修改：其他文章、工具页面、首页、既有 URL、公共模板和全站导航。
+- 验收标准：页面返回 200、可索引、Canonical 自指，列表与 Sitemap 各收录一次。核对署名、日期、分享字段和结构化数据。桌面及手机端无横向溢出，表格自动换行，两组图片清晰且完整。三条相关文章链接、两条旧文回链可达。正文仅有一个功能页锚文本，点击它和末尾按钮均进入 Image Editor 页面。
+- 不要修改：其他文章、工具页面、首页、既有 URL、导航和公共模板。
