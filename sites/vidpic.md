@@ -13,14 +13,36 @@ updated_at: "2026-12-28"
 
 ## 已批准任务
 
-### 25. 在公开更新日志记录本批次实际发布的重要功能
+### 25. 在公开更新日志补录已交付的重要功能
 
 - 优先级：`P2`
 - 页面或界面：`/changelog/`。
-- 当前问题与线上证据：预览站 /changelog/ 正文显示“There are no entries yet.”，目前没有本批次条目。
-- 修改要求：待多参考图和角色库相应能力实际发布，按本批次实际发布日期合写一条记录。仅描述已可用的功能：多图上限、单图自动使用及 @img1 等引用，或将已保存的角色带入另一部影片。
-- 验收标准：本批次只有一条带日期的记录，描述与已发布功能一致；尚未发布的能力不出现在日志中。
-- 不要修改：历史条目及日期，不写内部实现或常规文案调整。
+- 当前问题与线上证据：预览站更新日志仍显示“There are no entries yet.”，用户无法在此查看此前的重要更新。
+- 修改要求：按以下日期倒序发布五条英文记录。日期采用对应任务首次推送的日期。同一天的记录共用日期标题，每条保留独立标题和正文。
+
+  **December 27, 2026**
+
+  **Switch languages without leaving your tool**
+  Use the language links in the footer to open the same tool in another language. For example, switching from German to English on Face Swap keeps you on Face Swap.
+
+  **December 26, 2026**
+
+  **Use up to three reference images in one video**
+  Add one image and describe the motion, or combine up to three images in a single clip. Use tags to tell VidPic what to take from each one. For example: “Place the bicycle from @img1 on the street in @img2.” Open Guide beside the prompt for more examples.
+
+  **Bring a character into your next film**
+  Save a character to your AI Film library. When you start another film, choose that character from your library to use the same reference again.
+
+  **December 25, 2026**
+
+  **Preview the motion before generating in HD**
+  In Image to Video, generate a preview and play it back to check the motion. Adjust the prompt if you want a different result, or continue to Generate HD Video when you’re ready.
+
+  **Sign in with an email code**
+  Enter your email, then type the code on the next screen to sign in or create an account. The code screen shows where the email was sent. You can change the address there or request another code when the countdown ends.
+
+- 验收标准：页面按上述三个日期展示五条更新，日期、标题和正文完整；桌面和手机均可阅读。移除空状态提示。发布前核对角色库可从一部影片保存角色并在另一部影片中选用。
+- 不要修改：已有历史条目、功能行为和计费规则。
 
 ### 35. 确保参考图增删后图位和计数同步
 
